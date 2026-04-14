@@ -1,0 +1,28 @@
+# Root-level ignore
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and build artifacts
+backend/vendor/
+frontend/node_modules/
+frontend/dist/
+frontend/dist.zip
+
+# Logs and runtime files
+backend/storage/logs/*.log
+backend/storage/framework/cache/**
+backend/storage/framework/sessions/**
+backend/storage/framework/views/**
+
+# IDE/system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.vite/
+.continue/

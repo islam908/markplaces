@@ -1,0 +1,22 @@
+{
+  "name": "Marktplace - سوقك في الجزائر",
+  "short_name": "Marktplace",
+  "description": "أكبر سوق إلكتروني في الجزائر. بيع واشتري كل شيء بسهولة وأمان.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "theme_color": "#2563EB",
+  "background_color": "#F8FAFC",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "/logo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
